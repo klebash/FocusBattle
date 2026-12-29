@@ -11,20 +11,14 @@ FocusBattle is an Android focus timer app built with **Kotlin & Jetpack Compose*
 - **Online Multiplayer Leagues (Supabase):** Create or join leagues with a 6-character code, customize your club name & jersey color per league, and compete in scheduled **22:00** matchdays (Daily, Every 3 Days, Weekly) powered by fair `ATT / MID / DEF + Focus Boost` match simulation.
 - **Automatic Background Sync:** Seamless Supabase sync across devices with zero layout flicker.
 
-## Download
-Grab the latest signed APK from [**GitHub Releases**](../../releases/latest) (`app-release.apk`).
+## Download & Install
+Grab the latest signed APK from [**GitHub Releases**](../../releases/latest) (`FocusBattle-v1.0.0.apk`), allow installation from this source when prompted, and start playing right away — online leagues are already connected.
 
 ## Tech Stack
 - Kotlin, Jetpack Compose, Material 3
 - Custom Canvas graphics & stylized chibi player avatars
 - Supabase Anonymous Auth & PostgreSQL (REST API)
 - Local persistence (`SharedPreferences` + `Gson`)
-
-## Build from Source
-1. Open the project in Android Studio.
-2. Add your Supabase project URL & publishable key to `app/src/main/java/com/focusbattle/app/data/SupabaseConfig.kt`.
-3. Run `supabase/schema.sql` in your Supabase SQL Editor and enable Anonymous Sign-Ins.
-4. Build with `./gradlew :app:assembleDebug`.
 
 ## Privacy Policy
 See [playstore/PRIVACY_POLICY.md](playstore/PRIVACY_POLICY.md).
